@@ -1,0 +1,27 @@
+# map effects (MapFxTypes.h): fx2 <x> <z> <height> <pitch> <yaw> <roll degrees> <size> <interval s> <jitter> <effect name>
+fx2 8.88138 -20.6708 0.698997 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 9.68185 -20.4397 0.816817 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 10.428 -20.5137 0.816817 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 8.21095 -20.8223 0.554104 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 7.14342 -20.6991 0.554104 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 11.0281 -20.5859 0.554104 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 -6.32769 11.0796 -0.0850253 0 -9.3966 0 1 0.25 0.2 waterfall splash
+fx2 -5.79562 11.3463 -0.0850253 0 -9.3966 0 1 0.25 0.2 waterfall splash
+fx2 -5.26579 11.5792 -0.0850253 0 -9.3966 0 1 0.25 0.2 waterfall splash
+fx2 -6.80576 10.7857 -0.0850253 0 -9.3966 0 1 0.25 0.2 waterfall splash
+fx2 -4.80166 11.7912 -0.0850253 0 -9.3966 0 1 0.25 0.2 waterfall splash
+fx2 -4.24577 11.8468 -0.0850253 0 -9.3966 0 1 0.25 0.2 waterfall splash
+fx2 -7.0516 10.3803 -0.0850253 0 -9.3966 0 1 0.25 0.2 waterfall splash
+fx2 11.6285 -20.8026 0.879637 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 7.20892 -21.2923 0.554104 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 9.11618 -20.268 0.554104 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 9.91665 -20.037 0.554104 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 10.6628 -20.1109 0.554104 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 11.2806 -20.0814 0.879637 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 8.56368 -20.3135 0.554104 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 7.91954 -20.3484 0.554104 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 -4.14789 11.223 -0.0850253 0 -9.3966 0 1 0.25 0.2 waterfall splash
+fx2 -6.78764 9.98012 -0.0850253 0 -9.3966 0 1 0.25 0.2 waterfall splash
+fx2 11.9238 -21.1026 0.879637 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 7.70571 -20.8971 0.809433 0 7.07411 0 1 0.25 0.2 waterfall splash
+fx2 7.59372 -21.4376 1.05925 0 7.07411 0 1 0.25 0.2 waterfall splash
