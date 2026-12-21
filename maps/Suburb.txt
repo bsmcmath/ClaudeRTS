@@ -1,7 +1,7 @@
 # CubeRTS map
 # base <player> <x> <z> <angleDeg>   resource <x> <z> <angleDeg>   barrier <x> <z> <halfLen> <angleDeg>   mapsize <half>
 mapsize 17.8736 17.8736
-terraindoc Suburb
+terraindoc Robots Lvl 1
 terrainmat 0.0237885 0.0237885 0.0237885 1|Street||0|0
 terrainmat 0.041601 0.0307731 0.0115876 1|Grass||0|0
 terrainmat 0.116905 0.116905 0.116905 1|Concrete||0|0
